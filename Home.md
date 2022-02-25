@@ -1,1 +1,1 @@
-Welcome to the ecm2434 wiki!
+Documentation for the ECM2434 Group Software Engineering Project.
